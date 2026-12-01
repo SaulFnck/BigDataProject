@@ -1,0 +1,13 @@
+.vscode
+
+**/.venv
+
+**/__pycache__
+
+**/.ipynb_checkpoints
+
+**/data/
+
+U1_2_prueba
+
+examenSegundoParcial\data\raw\nyc_taxi_examen.csv
